@@ -35,4 +35,8 @@ python -m pytest
 - Normaliser davantage (sigles, dates, unités)
 - Lecture directe sur les haut-parleurs
 - API pour intégration dans une application
-- Choisir la licence et vérifier celle de chaque voix
+- Vérifier la licence de chaque voix
+
+## Licence
+
+Code distribué sous licence [GPL-3.0](LICENSE).
